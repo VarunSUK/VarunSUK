@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **LangChain & LLM Integration**
 
-- 🤝 I’m looking for help with **Climate Risk Alpha**
+- 🤝 I’m looking for help with **AI Safety Harness**
 
 - 💬 Ask me about **data storytelling using Pandas, Seaborn, and Plotly**
 
