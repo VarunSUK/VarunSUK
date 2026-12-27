@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Varun Sukhavasi</h1>
-<h3 align="center">An aspiring Data Scientist!</h3>
+<h3 align="center">An aspiring Alignment Researcher!</h3>
 
-- 🔭 I’m currently working on **Political Bias Predictor**
+- 🔭 I’m currently working on **AI Safety Benchmarking**
 
 - 🌱 I’m currently learning **LangChain & LLM Integration**
 
